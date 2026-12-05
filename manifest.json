@@ -1,0 +1,1744 @@
+{
+  "start": "2026-12-04",
+  "days": 90,
+  "practicePerTier": 200,
+  "elapsedMs": 474600.6791,
+  "files": 280,
+  "puzzles": 2720,
+  "totalBytes": 54096731,
+  "uniqueJigsawShapes": 870,
+  "stats": {
+    "killer:Easy": {
+      "count": 290,
+      "totalMs": 7826.517600000003,
+      "maxMs": 76.96540000000005
+    },
+    "killer:Medium": {
+      "count": 290,
+      "totalMs": 10953.107099999976,
+      "maxMs": 88.6771
+    },
+    "killer:Hard": {
+      "count": 290,
+      "totalMs": 20046.64789999996,
+      "maxMs": 140.66999999999825
+    },
+    "killer:Expert": {
+      "count": 290,
+      "totalMs": 24066.0696999999,
+      "maxMs": 194.63170000000002
+    },
+    "jigsaw:Easy": {
+      "count": 290,
+      "totalMs": 26771.332700000436,
+      "maxMs": 303.7140000000072
+    },
+    "jigsaw:Medium": {
+      "count": 290,
+      "totalMs": 37279.48940000007,
+      "maxMs": 417.41949999998906
+    },
+    "jigsaw:Hard": {
+      "count": 290,
+      "totalMs": 268487.9874,
+      "maxMs": 4191.1943999999785
+    },
+    "nonogram:Easy": {
+      "count": 230,
+      "totalMs": 20.557399999524932,
+      "maxMs": 2.441800000029616
+    },
+    "nonogram:Medium": {
+      "count": 260,
+      "totalMs": 140.56849999976112,
+      "maxMs": 8.51320000004489
+    },
+    "nonogram:Hard": {
+      "count": 200,
+      "totalMs": 77601.52899999946,
+      "maxMs": 2381.440399999963
+    }
+  },
+  "manifest": [
+    {
+      "path": "killer/2026-12-04.json",
+      "bytes": 109823,
+      "sha256": "15002b0a4f3a2b2d03dd5274895723043a9bfe8ca85c090ed5ba455010503d56",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-05.json",
+      "bytes": 110952,
+      "sha256": "9fa88c4fec0f0712aea592822cd1bc56f215dee91f28e90f4ead419efd8c136c",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-06.json",
+      "bytes": 109288,
+      "sha256": "3b191737a325d2be57205d507e3e9a0d2f48c07ee9eb7c2dc32de8ea97ffe9f3",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-07.json",
+      "bytes": 112059,
+      "sha256": "e57f5957d3517fb8759c4c7ee7bfd3309bbd52c4001035ae1deba2b6d703519c",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-08.json",
+      "bytes": 109765,
+      "sha256": "a96339eba4e499c9705d7431c4f444c5c3109d53f00f09d1957aab3e43a9831e",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-09.json",
+      "bytes": 104863,
+      "sha256": "8098a00e5701a25c102579fd1ba261cebb7f6771596bacbdb21f9be01e74a84a",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-10.json",
+      "bytes": 110161,
+      "sha256": "461aedd27d4ed5346445ad2af7fd7e8c6ecd5d165c94caab38ff38bfb45376a0",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-11.json",
+      "bytes": 108286,
+      "sha256": "b801b61755bc87a0d1a1f2d56c049b47102a1339e5148f9c58c8585160466ef1",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-12.json",
+      "bytes": 111171,
+      "sha256": "57d4b391f59c4384cd1fcff4588a979299776a9040570d7d010504e5dad282a6",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-13.json",
+      "bytes": 110597,
+      "sha256": "2b0ba76deccbe2c1293bef4233a902b7c92b3aa9014fbb0ed0d81ac4f6f196c3",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-14.json",
+      "bytes": 111175,
+      "sha256": "553865fad151fe1a3a1a3c51c8674d5ad58cdcf2122ca6e896841b07d5c21dbe",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-15.json",
+      "bytes": 106382,
+      "sha256": "ae6bae908724de5ba990e01ec379f5aa28f940a93cf62c0cd39ac84e23e78fa0",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-16.json",
+      "bytes": 110444,
+      "sha256": "e5cc42aba3d7cb262d05417640dee9a0ee83e4d8908901e4be2fe848913af78e",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-17.json",
+      "bytes": 112354,
+      "sha256": "340c2018abddda495eb404716ae417670fb6432d58544eec38b21b81be8a4726",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-18.json",
+      "bytes": 109644,
+      "sha256": "ad1d1f33688ea9c36e340613122d0e00d0db2b5ae7b9a564122c748b62e29238",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-19.json",
+      "bytes": 108359,
+      "sha256": "637339af1ca15a8aee952bb696bec5384240500c173620f1bbc306b9c58f8be5",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-20.json",
+      "bytes": 105716,
+      "sha256": "3bc57dcffc4e1c55f4de862435ed3755caa29e22594f197fb36aa136810731b2",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-21.json",
+      "bytes": 112004,
+      "sha256": "f716a32ff764ceb2ed11eca4e5b612d36ddd898313b3e21f90ff8d5fa98ae9ce",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-22.json",
+      "bytes": 111340,
+      "sha256": "60ad089feea541cb72a5b3a62511dc880fb98ff81ab6a90f8e9dcbfbcdd846b8",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-23.json",
+      "bytes": 105025,
+      "sha256": "a3cf77e06e3fb8cccf5dd2fc4bb7d78535f9be8f5c3d25be6ad3151baa58acd8",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-24.json",
+      "bytes": 110435,
+      "sha256": "4d24822bcfdf55709e6e86d0d3b29b6629fd60eecda22f078efb7d31ec5eb581",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-25.json",
+      "bytes": 110457,
+      "sha256": "9d86b02c1743a49b3ff93e866ce5099bdcccb6103407dd5e3a3bc16c5d0c6501",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-26.json",
+      "bytes": 106167,
+      "sha256": "922a22e36ff6dad33ad3baab6d5c99e4dbe1ab391adfac15930bfc0718589a18",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-27.json",
+      "bytes": 112283,
+      "sha256": "2b3c43fac9bbb0afaafcb987cca26d8d65e3d9c00c6c4a98b1bc71772f092d34",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-28.json",
+      "bytes": 109092,
+      "sha256": "634d7b3aafa72859340b72a51abb74faf62b3da458c6cafc069506950cc18d7e",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-29.json",
+      "bytes": 108438,
+      "sha256": "78be8c230cdf5c97a0a17ac41b69c26b15b5f82000e674dfc657838a9302c5f6",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-30.json",
+      "bytes": 107395,
+      "sha256": "15c9bd5c87dafcac29e5a196749de36e89d01e2d067de89ebd679971a4334e42",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2026-12-31.json",
+      "bytes": 108908,
+      "sha256": "c8c1e5449d1295fe908837dc179a5cb984dc0f2eac6990e753460e3ea2eefc5a",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-01.json",
+      "bytes": 110334,
+      "sha256": "90bbf4df34944802c111f4d248703c4f219fd11d65ba367ee58824d37cf6ae5c",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-02.json",
+      "bytes": 109649,
+      "sha256": "e6f75eb14932e207abcca45134bd7b0ca390cbc643f9457a041bb5491b913941",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-03.json",
+      "bytes": 111281,
+      "sha256": "c4159c2c213d96e369dd1ebba6b773603e603ec30875362be28b84395a753305",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-04.json",
+      "bytes": 107282,
+      "sha256": "0b256b9506be8fbc9ea2b2b91c007ca274756bc2304f8347bdc016d9c9f800e7",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-05.json",
+      "bytes": 110428,
+      "sha256": "7bd30949c9edb00965bac507fee3169133f18f5455fc55b22fef616f2705ef14",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-06.json",
+      "bytes": 109345,
+      "sha256": "c202365aa9b8dda9f462c573d6bd8c37dd13060d9b963ff1bdba6100544f918d",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-07.json",
+      "bytes": 108483,
+      "sha256": "0dbb52a7dba6a175544cea1de5e355308750c291df445d9068a2a6745d18106c",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-08.json",
+      "bytes": 112434,
+      "sha256": "cd9945475c9803478d483ddc3313771f109a721624829cd7412bbf36af4cf073",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-09.json",
+      "bytes": 109400,
+      "sha256": "feff85225e2ad12f6b7cceb3a804c9a81f05c9b32085db35a1f33ae38f6838f5",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-10.json",
+      "bytes": 107533,
+      "sha256": "e831f1ddf81f99812ca24c4ed0afd429b4cc32f76840f3531bd78b7fc32b9b66",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-11.json",
+      "bytes": 107891,
+      "sha256": "c6279b8f27d1fad407c9b2c561c5fa05a03e8d66f6fc77fb430ac8d32ef892d3",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-12.json",
+      "bytes": 110279,
+      "sha256": "c19a9660067404be52a13c7650594dd4dcd436e09323ac72cc9e890d2269e900",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-13.json",
+      "bytes": 111824,
+      "sha256": "aacf21d737dbb88782cb582157033490f9f67d97881f723963716108ea07354d",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-14.json",
+      "bytes": 111623,
+      "sha256": "4827275a2a52a25da2a121908881567c25b8ece553964b46491d4c762143033f",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-15.json",
+      "bytes": 107520,
+      "sha256": "09b40bb56536d85c1b8bd51c765a11b09f95f5aa59353a7d927d35b83f21f159",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-16.json",
+      "bytes": 109929,
+      "sha256": "1d3fe95f9a3655dcd7dc57e0f687fd5fd407173ed5739aa9738d036925cda44c",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-17.json",
+      "bytes": 110452,
+      "sha256": "369147bd0abc23c7fef01d8345bc3e72af0e4c8c7f5e4e72fde2ea14d1c88a00",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-18.json",
+      "bytes": 113744,
+      "sha256": "1cdc1bbbf0f9a219e34c05dd328b4ce01787ba560d99b034475b3015660c7e2e",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-19.json",
+      "bytes": 112166,
+      "sha256": "bd6d004789b31503bcf9848d253375faeeb1fd1793715fb9238ce693ef2cf3cb",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-20.json",
+      "bytes": 114030,
+      "sha256": "b20f61547bd3678709baffa639951378119636de99c20ea067f26ea976dc64da",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-21.json",
+      "bytes": 113521,
+      "sha256": "4015aa847346ff12a1915e4df3b080f3629c9e6387218f30493f500e7dc2caba",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-22.json",
+      "bytes": 109616,
+      "sha256": "30269308a713f38a576dd104bb4d729381568190a5aece0455eb1176da1d258e",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-23.json",
+      "bytes": 110685,
+      "sha256": "2e67cc26530beeaf0efe7ba8c5515e5d5badf230bf47c6b3e7ec5de942ed5244",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-24.json",
+      "bytes": 111698,
+      "sha256": "2a0abc7c9a7d40994dec1e3c47d000f0c0e382e45e0eb28afb2bf2357f9d5139",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-25.json",
+      "bytes": 111831,
+      "sha256": "47b458639bfcf3d1fe9c00a9bb6171d399dac57063fb269c352df05f20d2bc6c",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-26.json",
+      "bytes": 112349,
+      "sha256": "d5f3f6263a32aac01e97a97748acad4f91794fa832758a9da807a6d75e86e593",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-27.json",
+      "bytes": 116884,
+      "sha256": "658c73dba7d442945450706a8ebb319baec8ca44f786ae24a546afaf075f7025",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-28.json",
+      "bytes": 112513,
+      "sha256": "be7ae8ac32ac5688e935681e2019b260b655e3d71a041dec74b00ee479f19035",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-29.json",
+      "bytes": 109839,
+      "sha256": "73471375b1c192a3a8299be8d71dfac1147d1b90d43664efb38c1dcdd0a18901",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-30.json",
+      "bytes": 111133,
+      "sha256": "f91bd3174a4412f776694f93be4254ea5e1ee30a9fd7687db32b6ea617b01a7b",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-01-31.json",
+      "bytes": 106416,
+      "sha256": "518fd59a96e4f86380d79fd36cf8975176d198ec899ea373511130ab73abbcab",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-01.json",
+      "bytes": 110718,
+      "sha256": "468cdfe3594d36bea90add5f7c782635e0f85bcf49f358ae5881180b7833b502",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-02.json",
+      "bytes": 108692,
+      "sha256": "46f00423dca8836f05fdb2c522926d094ccf30b75d9a20268c325ae0dee13a40",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-03.json",
+      "bytes": 108440,
+      "sha256": "07d7ce23b71591b5fa277a98fda28d2f3ca2a28f1021a98c3006778ee9b24d03",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-04.json",
+      "bytes": 109768,
+      "sha256": "d5bbcbbcef409573e4c8077ffee347db9bfa766342a382e2c4d4b9ee42ca080d",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-05.json",
+      "bytes": 111330,
+      "sha256": "231275da0306e22b7c74148459c61ac6d8e8504334c8beb1704906ef0c93916c",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-06.json",
+      "bytes": 108000,
+      "sha256": "7582a3a2823d458bee1ac9e96ea93f232b10d1451275f5cc0cd7e7ab63663576",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-07.json",
+      "bytes": 110217,
+      "sha256": "dec270f5dc7e4702bcc3cf1c68d0b83f5c876889559bd9ae2eb8055e2ed514e7",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-08.json",
+      "bytes": 110869,
+      "sha256": "03a0c44d2a57120975b1a935dd3890016be2eb10db68747b1210b3715fb525d1",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-09.json",
+      "bytes": 108376,
+      "sha256": "16eaa6925fc0e46ead9f4167aef2c72f11e3952131d7a3c21446145b9c171525",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-10.json",
+      "bytes": 109901,
+      "sha256": "1c49326b9c684ef7ba7d49f8a49a0ded51d88d887184454118523890152b64d0",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-11.json",
+      "bytes": 110133,
+      "sha256": "4104fa1f2e86735641387e66ac15d0701a91520980fae7d9fe89f7f081b5e979",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-12.json",
+      "bytes": 106514,
+      "sha256": "291a04f320b57db9c3f23f22a242627686b0876db8998c6a4db52b506a083788",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-13.json",
+      "bytes": 113136,
+      "sha256": "ba559b4652ce6f28f417471628bd0c0687a489407f6b6c1e957166c9c03b6060",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-14.json",
+      "bytes": 107482,
+      "sha256": "2bc319d157f203c93f74b808a7447cc6bf385ab8df5575aea382da1b2675ee51",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-15.json",
+      "bytes": 108942,
+      "sha256": "35bddfb996a06cdf8cfc7fc256040ba34c9e47968af8ff65ab018d8486c80b91",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-16.json",
+      "bytes": 110454,
+      "sha256": "4cfce6120c37fd9caebf7e280cbbb67a07f9fc1b4305b68eb43e9592df302489",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-17.json",
+      "bytes": 111049,
+      "sha256": "119d4cc8120ba6a59af293299f9ab8cfdfdeb6a185fb9c4d0c44c86ca69e1cdb",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-18.json",
+      "bytes": 111854,
+      "sha256": "06c01abf2d9889541ade65a827a0f586cf81df8d3afd80e2ab4483d0cb500019",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-19.json",
+      "bytes": 110908,
+      "sha256": "f67a189e0c4e54419c6972d4959c28f5b9d701964b1942bfaf9f95479c7ac759",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-20.json",
+      "bytes": 111435,
+      "sha256": "11cbc9d034c381c2a51ff4053eccde864f889eedc14440a141c72f795a1590bc",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-21.json",
+      "bytes": 110617,
+      "sha256": "e629dfbbd30d51955fa6a42562b82e31567abb2a421ce29d5eee1690cb9b5f22",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-22.json",
+      "bytes": 111595,
+      "sha256": "e877eb3ab1b5b28bd29f87ad28a015005b8a24301905ee2fb52fe07d3cfd5534",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-23.json",
+      "bytes": 109536,
+      "sha256": "6cb00c4e111f4a1062687936a1c14e3a221cdc241b7b4385135b37514bf8e37a",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-24.json",
+      "bytes": 111779,
+      "sha256": "832727b095c64866d701436bb1eb26f36f21d37201b45883cedfe42ca7adbc33",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-25.json",
+      "bytes": 112368,
+      "sha256": "6c01ecbf5b164ae59e6e25ba3520478e68fcf1423cce352fdc017b3726b99360",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-26.json",
+      "bytes": 109482,
+      "sha256": "85f4af008739d1ec3fcb7b628f453a1574d5cd9977063f92cdc9964ede850e87",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-27.json",
+      "bytes": 112618,
+      "sha256": "333d0f6deb6cc822c801adc6a6aa5d2ff621e6979006587761e6e8573f2ce6cb",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-02-28.json",
+      "bytes": 109046,
+      "sha256": "5c600bc4e229a0313afeb3498971fdf38f66ae562cef94fc3a261d5e61969029",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-03-01.json",
+      "bytes": 110085,
+      "sha256": "a66af37c3104e70ab65bb37dec80397f8bbf52eb1911ee1477c7505c4d38870b",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-03-02.json",
+      "bytes": 111132,
+      "sha256": "b856c42f9b3e60806532195d1eaa792db172fdde9cbaf72f64d450c805ac5d35",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/2027-03-03.json",
+      "bytes": 110719,
+      "sha256": "0f998abf73288575759ec7c528e1d22223d8c830aac1a4cfd985231eef1cdc7e",
+      "puzzles": 4
+    },
+    {
+      "path": "killer/practice-Easy.json",
+      "bytes": 5286904,
+      "sha256": "4e768137544f60df76846657a02971f811b1b501c793c77ec0e93452c8bfcd96",
+      "puzzles": 200
+    },
+    {
+      "path": "killer/practice-Medium.json",
+      "bytes": 5600084,
+      "sha256": "8d8dffda22e85ea5d8199c55af48db43eb048b776d994927911abd33718d6cf1",
+      "puzzles": 200
+    },
+    {
+      "path": "killer/practice-Hard.json",
+      "bytes": 5680452,
+      "sha256": "3d5e11fcb348d26ebb23c30c74cb696b199c84c609ac43e54d81b020afee7935",
+      "puzzles": 200
+    },
+    {
+      "path": "killer/practice-Expert.json",
+      "bytes": 5521952,
+      "sha256": "246e5805b3e846bf5b8f4569bef0f4e2cd32b10ab3b9c3c3a297759a692ad876",
+      "puzzles": 200
+    },
+    {
+      "path": "jigsaw/2026-12-04.json",
+      "bytes": 76686,
+      "sha256": "fc2740283cf21864f5512b636921b5b373a8199580320b48761cdca59079baae",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-05.json",
+      "bytes": 74542,
+      "sha256": "8dd6fa6d7b9c7b1d6249a751b340ac72b7bf4b99c69be5a63a604509c43774ed",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-06.json",
+      "bytes": 73646,
+      "sha256": "2559fbe018cd6c8fedfa98e9efbb4476c88e52f627304dd32ee30d3945b13f69",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-07.json",
+      "bytes": 75051,
+      "sha256": "37b97f7126922447c3ff6db05c565c9167dd5c9549d92090bb7464991a7897ec",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-08.json",
+      "bytes": 73161,
+      "sha256": "d45cfe19f8283614d56fd388ca5d05fc644d6494816bb8b85ac35f4d82cb4faa",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-09.json",
+      "bytes": 74228,
+      "sha256": "378420318e9c9a40dbca953d3682f5a81b65c178fb25ab09f6ebdfe87a9453b1",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-10.json",
+      "bytes": 75300,
+      "sha256": "4e5dc3512545c491b33c361f45846b5e40cf66deccae88a936541c88a88b2184",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-11.json",
+      "bytes": 75291,
+      "sha256": "fa77ee2f996ac0f3cf83d4d2d278f42f63f1215c79221d38efdd866f676c8b44",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-12.json",
+      "bytes": 76207,
+      "sha256": "dc8983404d3e8eeb434c29c6b6c304b687a236c289724cf341c83ab380006f6f",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-13.json",
+      "bytes": 74392,
+      "sha256": "2c7c095e32ed7f970da5dd4b5527a48a878d24c6a4a1713377ddb7d12c90a6e7",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-14.json",
+      "bytes": 75973,
+      "sha256": "b91afd4800088aa73102afdf8e36818a1d6e5f7da3e6bc9c51d4945b28df40cc",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-15.json",
+      "bytes": 71254,
+      "sha256": "2ace4c18dd0524783a5444a2b78e4d53e0043ad86d7416173cd1a2dab8e44e66",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-16.json",
+      "bytes": 74271,
+      "sha256": "d3b7b1b0708b482c93e762c8a63f574dbfa6c74923197943f820f4667a310358",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-17.json",
+      "bytes": 72110,
+      "sha256": "271e91f3ec2965cff4bb932f15ce57dbafda0c04f1eae5d40853c1bfbe396a10",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-18.json",
+      "bytes": 75151,
+      "sha256": "2189d84313502bd64ea0339ff3d9d3444953824989d295bd5ef521a3b0c369db",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-19.json",
+      "bytes": 72468,
+      "sha256": "f60b3dfc3f702fc1861af4c750d2286447dd31c40a3c964b7f4799eda9605b2b",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-20.json",
+      "bytes": 74173,
+      "sha256": "381c749735b01be305391d921f26f1b385cefc807bf830804cefcebbd991ee7a",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-21.json",
+      "bytes": 75493,
+      "sha256": "79d792f0a91677605f11c10a0bc8d99340d0d3b4a9f7a8b9ba3e23fb9c6a22c6",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-22.json",
+      "bytes": 73584,
+      "sha256": "3815951075adffcda43f08d133c889abfd5a4d4b54741c57d0398ee0522cb341",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-23.json",
+      "bytes": 76706,
+      "sha256": "111db47af8305fd785426a386c6423eebc7d48701307930c80aa8f799f2ffab7",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-24.json",
+      "bytes": 74380,
+      "sha256": "3873c29b8780db52affab7f713e10bff224fb1e9742f65f4dbdfe60075878331",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-25.json",
+      "bytes": 73959,
+      "sha256": "67a05ccc49f1e2a1b85fce9f74f58a72e52776597ce55c9d199832acf49281f8",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-26.json",
+      "bytes": 75928,
+      "sha256": "a036644d3ad2ec7987ec4b01ccb9582bda3c445977fe0848319f99a7237e5ef7",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-27.json",
+      "bytes": 75524,
+      "sha256": "d45bc20c263c9ef93b2a1aa54aa3dfea39cd0eec818fbbf50c74e0b53c3d2ed7",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-28.json",
+      "bytes": 73877,
+      "sha256": "34c3e910db3efe9c3d98ba9e9650cb5314d2fe6710d1578baa47f52451f3631b",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-29.json",
+      "bytes": 76122,
+      "sha256": "b917f3ba0223337ceaad45e221bec6ffeaeb1ca3a9521ac9e936abf8b0c93c0d",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-30.json",
+      "bytes": 74495,
+      "sha256": "9eeb2dfe752b345f8142de95faa33d1bf66a6528beb585f24999188ea2800f15",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2026-12-31.json",
+      "bytes": 74032,
+      "sha256": "b382a30748b0eac2caa2235a463f65ea0d204fb259163146b1e9b28d010412be",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-01.json",
+      "bytes": 73084,
+      "sha256": "9ace858f351acf8a93dcaf07f6f8d3bc643968960075a8a6ebe9eb2921f2b371",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-02.json",
+      "bytes": 76635,
+      "sha256": "c8bb0cda123d77b520169191e871c0f16d466951ae16f358c95dfda20e8657a0",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-03.json",
+      "bytes": 72454,
+      "sha256": "c3a6bc92839060a689c45d1cd167271b6b208a77d9a714fd02331882a511fb8a",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-04.json",
+      "bytes": 72345,
+      "sha256": "36f92e257b51e4c08860d44cda1676776380a527493f284e9c9541035af230fa",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-05.json",
+      "bytes": 77785,
+      "sha256": "6c1aef97330c0f50238b76d054304b76d5402d3a68b15399806f5234846b40a8",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-06.json",
+      "bytes": 76248,
+      "sha256": "08c63f2a8c96e9450a0ab7c7d3196d8e44e99784731874d4ab3c85f47d461e1d",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-07.json",
+      "bytes": 73775,
+      "sha256": "f9cd4f6a257610b9c13650e14af13c57cebd9d078a0b916233e97541ad4b64e1",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-08.json",
+      "bytes": 74791,
+      "sha256": "bfdaee4d72ef3686d0cf5c5156412d2e3c28af35960c3d0e1e7cab7d8217d6d3",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-09.json",
+      "bytes": 74356,
+      "sha256": "021e6307bd05f8d31ae2ad1b039448b757f32fc4699783f18e667b169585a200",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-10.json",
+      "bytes": 72567,
+      "sha256": "dd5f54edf2113753571d5d32133b0aaaee05c2d9cec0dc38f75e88551a981916",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-11.json",
+      "bytes": 74151,
+      "sha256": "dae6daf939457e56142bf8dbdd59aa8b9a50c1d8aebf18a3a731d2974eef59ce",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-12.json",
+      "bytes": 77368,
+      "sha256": "76e49087b4644a018fa89e70017261560ce641c0c45384cb50dafc5927021ec3",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-13.json",
+      "bytes": 74722,
+      "sha256": "2777d3f47fe75851846cc84800b61876bed90940cec1c5656ed0e157d5ead040",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-14.json",
+      "bytes": 72934,
+      "sha256": "2482a4c14a78895eee7038d9a8ec29e0abbb04e414716b98586ac709e0fcb299",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-15.json",
+      "bytes": 74504,
+      "sha256": "f25364f371f5b89b2285eeea7ab071572c07e2db9b0a99ab6f6fa56b5d1efc4a",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-16.json",
+      "bytes": 72806,
+      "sha256": "04006a67f16916787b74a77d88f9181b8f154e86e2f78eefd42811aebf306501",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-17.json",
+      "bytes": 74853,
+      "sha256": "d8384dd37cf92693058507e6eed0c8d60d5f8337f8b96751406163003473ceb6",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-18.json",
+      "bytes": 73577,
+      "sha256": "fab9e78b922e2c04e8a87b7856740b9a8e45efe3a18ff2f58d329a72eb6cb320",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-19.json",
+      "bytes": 75515,
+      "sha256": "57cb93ac6846229204eea2ce41f5e1502c72f486e83ce3c5079479f474062924",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-20.json",
+      "bytes": 73411,
+      "sha256": "a23090325afc25747f876ffa6ecc7c4d837f5c47660a9546c35f476493fcdd47",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-21.json",
+      "bytes": 75348,
+      "sha256": "2785c8a09ea4635f93948a28dd9a40b1cc81a2e8bfc888972efc1ebccf366b56",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-22.json",
+      "bytes": 75954,
+      "sha256": "2e7cf10ced67a7fae3f2ee4d5a97aee1ef5929feb0b836a4a1d327d6f49c91a1",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-23.json",
+      "bytes": 74748,
+      "sha256": "c8bec9a460e115ab3837079c2848d8121852e87e2d2650ffae3e455524772170",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-24.json",
+      "bytes": 74338,
+      "sha256": "6184e37d45935661ddd83d098289e9d69b679f8fa99106db7dfa0986bac4042a",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-25.json",
+      "bytes": 74585,
+      "sha256": "d39c6394c6b73c8e334b8b89a156e46b15e317d00a409997bfc41e0bcbde0797",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-26.json",
+      "bytes": 73738,
+      "sha256": "2ff5dfc4ca276e89864fa4f117e97328d79477754de652b897d1061f7c5b1a2a",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-27.json",
+      "bytes": 73995,
+      "sha256": "1f769bda6a60142b8514a3bf5e73d43c7ebb884a036534cc6b92f22e0be7a974",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-28.json",
+      "bytes": 77226,
+      "sha256": "45837bf462c1e54b02a25e6ecfdcd6ce6758793fb529b8866c48d6389f60dcfc",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-29.json",
+      "bytes": 74188,
+      "sha256": "b0235b36a68c4fa9ab51721eee741ff95ec107c9293c86bdcbacdfb440a71317",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-30.json",
+      "bytes": 74641,
+      "sha256": "2ca7d86d886ef875f45d9a0c90d1c1a5ac84f65e531811cd7587e6bc6f683849",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-01-31.json",
+      "bytes": 73168,
+      "sha256": "9af033bb449772b99faca01c4be7db3bde97f312196b9a05df9cecad7e9e54bd",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-01.json",
+      "bytes": 74742,
+      "sha256": "1aeadb9aa70bcf8ed7cb52d0754c5513416c7c5cba345794f85612bbc0ea295b",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-02.json",
+      "bytes": 73708,
+      "sha256": "bea5c2e6143433c0d65c3bfc5db1f50d9dbc2e5c67830cfa7a20d64b9a3cdc05",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-03.json",
+      "bytes": 75119,
+      "sha256": "57a546cdee22c7a8b7ec93f3c1257203f9e19f4ca0cd0dd74a199e8bda813c05",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-04.json",
+      "bytes": 73428,
+      "sha256": "9b6095285e59790c9935b2f2b332fe1459327fabfe37cb540554bbae00702823",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-05.json",
+      "bytes": 74294,
+      "sha256": "8082f21873b038f319a3c14b42db6d59d28c10486f90343facd604d24e9033c3",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-06.json",
+      "bytes": 78029,
+      "sha256": "b4b442008e48f1e67bd513eb8ff31c1c775d6e06687715e9ced02d68cd6bfe82",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-07.json",
+      "bytes": 76390,
+      "sha256": "9cb19009ae47162396a6d8fd6222d146bdc376911d68a8d95c914c935fd61ffa",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-08.json",
+      "bytes": 73949,
+      "sha256": "b8440787e5635459c94990a940f7180c1db118ea3e096f563740134e23ea7e89",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-09.json",
+      "bytes": 75546,
+      "sha256": "579d6d2571de6cf00838352e4e279ef5f1b56b69736cc0c1f6654f0228e39c29",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-10.json",
+      "bytes": 75401,
+      "sha256": "efa4d8f50c5e5f61bd7acb6faa89a952f9b6007f70bd20a389c93b2f3b8dceb3",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-11.json",
+      "bytes": 76935,
+      "sha256": "7fe4f0919e28ab7aa33c25a5bb044f24b2d3a69a54763ce2c620f9b7bf979cac",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-12.json",
+      "bytes": 76103,
+      "sha256": "fcd9834aa736d6f360753571f3210c59b2ee49c5bc5145685be3cb4aa38b5ee2",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-13.json",
+      "bytes": 74790,
+      "sha256": "e95ea7f0423e5d0f2ef0d9db3a1e2b32adc16d7b1da59549dc537507cc0c53ad",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-14.json",
+      "bytes": 76004,
+      "sha256": "294f097b98e2087fd2c14f4da9e8d1ca29f061a80bdf7f9097bd38320b6fad54",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-15.json",
+      "bytes": 73373,
+      "sha256": "334593c308603cb3d8eeb773a6dbf1ea10e3857bd8cd846dc5638b76b7f0c3bf",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-16.json",
+      "bytes": 72232,
+      "sha256": "21c4c07458c5e63eda95ff354d87bcc4b41bc43cd5a25dd4969ec6b11c4ba9c1",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-17.json",
+      "bytes": 75926,
+      "sha256": "ab3066f657d62fb66144ecb5025e0f3e961a74a5452c8cbca12f91161694233e",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-18.json",
+      "bytes": 72960,
+      "sha256": "0825b3c5bbe856517295900736e875ffe891849a9a718ecbf9d1403fed87f986",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-19.json",
+      "bytes": 74758,
+      "sha256": "54d854150ca642ff17fec282801cfbe7863c93a7022e987631ed80d04f7663ed",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-20.json",
+      "bytes": 72951,
+      "sha256": "2fffd4eccea7420a8d7e1c570d9b1f2adc5bade26bf4024533dcdc876a308274",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-21.json",
+      "bytes": 72514,
+      "sha256": "76922a8fc2fabf552d1688a8aec605fd723f2bbbc704d13987d99e3ff7b8220a",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-22.json",
+      "bytes": 76538,
+      "sha256": "789800a02788cec48f9d74018fdedfa8ba3514bd6c0b237de497bf1245246ac6",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-23.json",
+      "bytes": 73128,
+      "sha256": "b62289724654f10e8cae368932ba4317336a205b4cff9a85c3d2438bde03992c",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-24.json",
+      "bytes": 76105,
+      "sha256": "467ad34f5068033200549eec7ce0d08586b63a8ad7c4749ef8c0f8a8186e3415",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-25.json",
+      "bytes": 73935,
+      "sha256": "1c201288ae1682609b097f67a8ab19cf0c317add7d1de3002cd520d587652472",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-26.json",
+      "bytes": 74528,
+      "sha256": "35f7534614686390b6af7db42ccd9467d68489ba25d5404c4b5bd4b88077602c",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-27.json",
+      "bytes": 76796,
+      "sha256": "c9d2746414420e0e41bf71671a8d7e31d9ca02f4605a44ea05595b19bc92b924",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-02-28.json",
+      "bytes": 71962,
+      "sha256": "b695e1858bcce1d228599471f2ed2eceb864651da97ccd5ad77ebb78924ce8cc",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-03-01.json",
+      "bytes": 75013,
+      "sha256": "225dcc0b2f2894d07d47de45d4f49a486d592951c9b6c6ef9423048d69b8c2ba",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-03-02.json",
+      "bytes": 73087,
+      "sha256": "845776f8dada77044a6c2fd27203bd310eb28989abd1c25cbe703cd64cc11599",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/2027-03-03.json",
+      "bytes": 76493,
+      "sha256": "2e9362314896b3491046900503bc2767d49fe059634ad2b9b90f26dc4016ecf0",
+      "puzzles": 3
+    },
+    {
+      "path": "jigsaw/practice-Easy.json",
+      "bytes": 4875294,
+      "sha256": "45eb793a97103abac5b7f7ab0cf9149737c6a58965575d7051295e5daa42d9c9",
+      "puzzles": 200
+    },
+    {
+      "path": "jigsaw/practice-Medium.json",
+      "bytes": 4998918,
+      "sha256": "0434c7a6b6043a066e1b37aa5d879538c4a2b69a947fff57b9db90f01c39e663",
+      "puzzles": 200
+    },
+    {
+      "path": "jigsaw/practice-Hard.json",
+      "bytes": 5019015,
+      "sha256": "b233874594c34fd90f8dc65f3d9ee6d5b1bd81f1fd713044db3b415142a7de30",
+      "puzzles": 200
+    },
+    {
+      "path": "nonogram/2026-12-04.json",
+      "bytes": 395,
+      "sha256": "6393e32aa74b2735765b214798ed17e0c03d31b2bcabcc3d69701a693e00f8df",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-05.json",
+      "bytes": 647,
+      "sha256": "e73a20548a54be9444177db4e1d9883aa139323407d6bb7d225564496d782bf7",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-06.json",
+      "bytes": 1058,
+      "sha256": "e162d799cb9d64d1b3cd338574d6111c0f982dfdaea33d19aa007d4c50b3b906",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-07.json",
+      "bytes": 393,
+      "sha256": "6c5f67d546d68175648fe85e54e0ecdeb38b9887fc4cdd3542e173037c05efe8",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-08.json",
+      "bytes": 671,
+      "sha256": "56cd9c02ad7455d88b43409f0878f3c5aece648eb66f21165f137a2ed5ee40de",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-09.json",
+      "bytes": 1071,
+      "sha256": "bcb6030936b6cd99fbecd2538cc002c595aa9790f7e66c3b7945135783c9a223",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-10.json",
+      "bytes": 393,
+      "sha256": "07aa2d833b7482706301a38c690af618f5675222bf26dbd72464f35003b98a8e",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-11.json",
+      "bytes": 669,
+      "sha256": "a35f38b1e9e840ee10342a8ee202ef029e72e8f31de110c5c43d7dc01003a73d",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-12.json",
+      "bytes": 1045,
+      "sha256": "1f8fa8bde3b80a5f4753b0b1752d074281a3bc3cea484484d1b0cfcb9bb54090",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-13.json",
+      "bytes": 399,
+      "sha256": "44be80046bf898568691a3647026654ae49fbd8c7205c7af06837d9e8b283cfe",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-14.json",
+      "bytes": 655,
+      "sha256": "dddf8669b16478ebe798037870edfeec818a889ba60589df4cdc315b5d622dae",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-15.json",
+      "bytes": 1073,
+      "sha256": "c110cbd8cd5a9a2a74c126309d4fe5e033d42cb196fe20362ecd411d822b40e0",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-16.json",
+      "bytes": 389,
+      "sha256": "9e20ee6e0370601f2bee91d1ac88b0b2bbf2b47149ef4e8fd315d7ebb865b8de",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-17.json",
+      "bytes": 644,
+      "sha256": "2d7bc287b4f57573f406ba453900ab1867651018120b3aa1ef696425d97d1973",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-18.json",
+      "bytes": 1063,
+      "sha256": "f94b579ea039a1304df686791f2b00b1af8729848fff5a29d80ba91239262c70",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-19.json",
+      "bytes": 391,
+      "sha256": "2da3cd2eccf326c6f4b8295abfaadf8fa577bcf09b32fcc834e11a950e0a2f58",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-20.json",
+      "bytes": 651,
+      "sha256": "c95b4f03677162047c804638bd8c8f34447e1e8165f427aab1c3bb0e69246e99",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-21.json",
+      "bytes": 1039,
+      "sha256": "8102ebf6ced15f742edf6e7b93647feca1e8be8017f4afdac4278b70eaf88beb",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-22.json",
+      "bytes": 399,
+      "sha256": "0f27654e1d0704794743f3d32c3bec2fefaf75f65140f40a8f7d5bbfc5007653",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-23.json",
+      "bytes": 655,
+      "sha256": "1e0e0afeb6b0d776a66ae5ce061ea79c116ccb89515bb5a46848eef3476e3090",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-24.json",
+      "bytes": 1057,
+      "sha256": "c493c04f8904b5df9df035fed621ce4c24ed9c72324855fcf58fe448a98a1a5f",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-25.json",
+      "bytes": 397,
+      "sha256": "c13ee6fbaaf5acc9fa99b98a1357b0c53dfeb63738d6bea55b7b3bcd702461cc",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-26.json",
+      "bytes": 647,
+      "sha256": "ba4789e6f96c10ef721d6e7a4f4ee87398c00109b71513968f56f1975abb690d",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-27.json",
+      "bytes": 1057,
+      "sha256": "7bd0ae9bc726abaeaab4c1b79d0fcbd8de4c61bbd1499c3b96d8a7e9c274d30c",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-28.json",
+      "bytes": 388,
+      "sha256": "8f0a69950d23a5fffd8ca423d33e2c50b9f28e63e8c317e77cfbf233d6cc0d59",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-29.json",
+      "bytes": 652,
+      "sha256": "9c87d87d5e8a130f59e63ea835a0b39b883eeb053b0f5aa9b5cb32ccb07207ee",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-30.json",
+      "bytes": 1055,
+      "sha256": "6dda8a75e9a369f1dd5a0fd8cebfc1527bbe4c4f49ad0d244d51d1e9339aa63c",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2026-12-31.json",
+      "bytes": 395,
+      "sha256": "2f0510b26d3f1a96cc67791472e4fa24e657144a5e4ada10520c1b062fa83698",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-01.json",
+      "bytes": 651,
+      "sha256": "8551b618f1eba9e3e346441a65e95b2da8731f2e956e16e05054b39c6ddbfa4c",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-02.json",
+      "bytes": 1071,
+      "sha256": "db031a37d2ab62c1c23121b6cc1e1be001aaa474216dbeddb2980c1d54bc24ba",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-03.json",
+      "bytes": 395,
+      "sha256": "38f2e037295943b777c25adc98d0c486ab57e65da2a022375aa775633ca9208c",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-04.json",
+      "bytes": 644,
+      "sha256": "f7d688344453bff2e4733d741f605b242bffcb51ff4754581ffe993d0b75e5f7",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-05.json",
+      "bytes": 1073,
+      "sha256": "e51e1be6cbb99dc9e6daf26067ca87f328f35adfc2ace9f104b52df25f0c9937",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-06.json",
+      "bytes": 397,
+      "sha256": "55aa31584339e48656532708950a4bbe07436cbd6a6893264ec8fac460d4e30c",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-07.json",
+      "bytes": 663,
+      "sha256": "0d99b2af7e9b22989a607e6a0dd1c78452fedb89e54ebec32a1caaca796f6f1c",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-08.json",
+      "bytes": 1072,
+      "sha256": "7352660015368f1691bec30caf070b3d31ba6eb86412e0dfeffa8fb6ef5f856e",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-09.json",
+      "bytes": 395,
+      "sha256": "3a25109e3d26a0997277a7af8009fcf6030a2cb69d7c118ecdc4e50252f38a48",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-10.json",
+      "bytes": 663,
+      "sha256": "4405d12d76c01efb22e583f8857adcc0c737109032ce7cc70e07cd85c1fcad59",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-11.json",
+      "bytes": 1067,
+      "sha256": "53e61770d1772c7c56cc12de40c0ed29139cb5273396630cd1b7a8bda73c04e4",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-12.json",
+      "bytes": 395,
+      "sha256": "90ee1d31a7895c316f05fff0fe48d0821f3b48935b98550dab935572da0c707d",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-13.json",
+      "bytes": 642,
+      "sha256": "844c92bd5589df045b2a4ec22791b15e36ddbf8f379ae0ecbb63ec5d9c8cb11f",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-14.json",
+      "bytes": 1056,
+      "sha256": "2237d409d99c67bc80eed68555b2348f2a3cd8cae5ba246ad6e4dc9f92cb3f0d",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-15.json",
+      "bytes": 387,
+      "sha256": "b8782a24c8685bdce935d43696e56fbc3ed1357505871ea1a6e0195e3491c1a6",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-16.json",
+      "bytes": 665,
+      "sha256": "6a02c69d41d94438d2f449c5eaded671083c870c2210a39ac331337cbbfb35e3",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-17.json",
+      "bytes": 1051,
+      "sha256": "4003db34b3f780cae876eb41140e74f5d1d07c1c888dae346a029c8052bd3c63",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-18.json",
+      "bytes": 391,
+      "sha256": "e5f7374dc418e34e209eed42416d8628a2589bd3c2e2005f8a9cd88d71dd13df",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-19.json",
+      "bytes": 661,
+      "sha256": "5b2997cc8e4746e6d721d8f5c46ab8228ed3efacd852992200741e8708ec2fe0",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-20.json",
+      "bytes": 1049,
+      "sha256": "464f598eab9c36dc5f692aedb60a89fc1e5bf6cf47dab962712f86c2e8416852",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-21.json",
+      "bytes": 395,
+      "sha256": "6eaab12f7d4cbe4eac374a9741f55b02341cebd6b1a343fedbbcaa88ddcd15b2",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-22.json",
+      "bytes": 651,
+      "sha256": "af19949fb6a61763f89ef13232ab33a8bec72ce86cb545a67b3a581c8668d955",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-23.json",
+      "bytes": 1067,
+      "sha256": "841e4609eb2184a24496253c0de2061c7f5c78455f5873e417f1d0509175a835",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-24.json",
+      "bytes": 393,
+      "sha256": "20bed1a0c734e0a048a7e66789bc17aca65c52a2813e7bb13a03037e97b3e856",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-25.json",
+      "bytes": 657,
+      "sha256": "7542a3a628dcbe3839646cb1d29ca3148422c4aed68622b742f0936ba666f2aa",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-26.json",
+      "bytes": 1054,
+      "sha256": "7779bc0a6825cc6f4195e9044517d3c6044bc04c68afd3a927c08b0c10835289",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-27.json",
+      "bytes": 399,
+      "sha256": "061307b0d902c3b011ea386be22895f6cf2e172a8cc9a0933581893de21e5207",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-28.json",
+      "bytes": 653,
+      "sha256": "174f083e490ae7b52935637332be80c7f2407581c48174ae298520c1f0303874",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-29.json",
+      "bytes": 1059,
+      "sha256": "08faaa4d59f864c755307c4cdc0194fc35b0a0b775fd5ba80d1df28b4afac9a4",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-30.json",
+      "bytes": 393,
+      "sha256": "40c133015a6e6d3de78e0b00d7fde5c4b9aa72adc16c8412e4302908dae7d24f",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-01-31.json",
+      "bytes": 647,
+      "sha256": "4bf4dccbbd03c26aeeb1e78490339cf3a3d139be1dd1de0626b4ebf561e4b936",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-01.json",
+      "bytes": 1047,
+      "sha256": "e8c707d773f7139939f5beec565cb7f20ea05db3143c626e237f8edf91ace5c1",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-02.json",
+      "bytes": 391,
+      "sha256": "c099f045a31af6a9c568c4c27ae75b05ef8839707cd6e35539643d117acce521",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-03.json",
+      "bytes": 653,
+      "sha256": "f480e42b364f5aeb55bdbfd54302b34faeba50eb07503f1b223a34a17682104d",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-04.json",
+      "bytes": 1072,
+      "sha256": "b42bbde3c8ec521545ff53301e01ba45065e253e7da0d6769b3d29b1bbb219c6",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-05.json",
+      "bytes": 391,
+      "sha256": "6d0d73db39c871973c5f6e494ed62d25bd53efea26a741434327a0ca3f5bd77f",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-06.json",
+      "bytes": 649,
+      "sha256": "9cb94b8bab5cb261b80f599aac4cc2775bcdced77c2578d2112ac38fccb5e958",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-07.json",
+      "bytes": 1064,
+      "sha256": "032862a18c424569811223f2e381d3ac791a48d5b7693d147b9517b083b3032c",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-08.json",
+      "bytes": 393,
+      "sha256": "4c78eae00311766f6e12dbc6b45162a78698141f87ed68721ecbd93b7236c228",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-09.json",
+      "bytes": 639,
+      "sha256": "f175be1ddf71e08e117bfcaf2da09626c72fa1b635916ccb9343901aec02e2cf",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-10.json",
+      "bytes": 1080,
+      "sha256": "a40f1003ad5595a88081b225f4efd2d22601a3177013c28077a270e23b0de1b6",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-11.json",
+      "bytes": 397,
+      "sha256": "275e28a57af2934f7acfd560a47cc03226db28bfbce1f63ca4f21111410ae470",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-12.json",
+      "bytes": 655,
+      "sha256": "6953b270a0bfb9dc46c386c915c866f361f0b09b3a7247b1a65934c3ae23fdaf",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-13.json",
+      "bytes": 1072,
+      "sha256": "9fb56912eb64c09c5192a3139cab690a1ac4e7006664c69e70fdcccac59900a5",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-14.json",
+      "bytes": 393,
+      "sha256": "36834c5d4bc9f1e753436348d3cc8ff342610396b35029d291165922947c6958",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-15.json",
+      "bytes": 671,
+      "sha256": "dcf89386d0b992dc25e28f0b6790963526763fc94be22d620c3a27f9bd109cff",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-16.json",
+      "bytes": 1065,
+      "sha256": "da1a2d2b734192e999268d4689aed39ca111a28a9eb8c18e3b192dde5b58df9b",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-17.json",
+      "bytes": 393,
+      "sha256": "d41ebc34efc2f98de7d9cc7c0a2953f784caa0a39854dbc980b7bdac6b69284d",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-18.json",
+      "bytes": 668,
+      "sha256": "0cc9d7c93083beabea6fe4c64c56d49d944a8af00cd32e9ea901309e5aee2afa",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-19.json",
+      "bytes": 1066,
+      "sha256": "ff72cbdbcec93765d090eb8b31d911050ddb3687f6bf71cf3a1d32c6b7dae05c",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-20.json",
+      "bytes": 395,
+      "sha256": "ba6f49995200ce1a95853763e6c6de177ca4e7aa2ea412980f51512328cf6410",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-21.json",
+      "bytes": 652,
+      "sha256": "3914260759887317b0116c778dd73c1140c0ecf1be4d0751445563d29273a9cc",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-22.json",
+      "bytes": 1052,
+      "sha256": "1580ab68186fccabb4e35e377d073af139c6373345c4f0f0d5ca445af3c2354b",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-23.json",
+      "bytes": 395,
+      "sha256": "6f8f77be16c4fd3fa86f5796e5be189f491b9232f797c4d8ea375f8244579abb",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-24.json",
+      "bytes": 662,
+      "sha256": "2f2af494d9628972676681028174262e56b6a043ed0c24921704468f6f0e5638",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-25.json",
+      "bytes": 1059,
+      "sha256": "d7c56d30c072593ce43573ad597a3c33d77e5124e7baa190e5365f3f38b3d276",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-26.json",
+      "bytes": 399,
+      "sha256": "adb121a866e53b76a177c11daeb0e1c2b9657c27eec97959cb37c784fb3b3b58",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-27.json",
+      "bytes": 655,
+      "sha256": "5609df749c9788bb3358242109750c1d9552253c0ebef2d696c0f64841326cdd",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-02-28.json",
+      "bytes": 1060,
+      "sha256": "5fdf9f5cefa51a6b6a1a2fa40de7ff0c315783009542108cf3d876a7b796fafb",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-03-01.json",
+      "bytes": 393,
+      "sha256": "1926a9e90c8fc23b018ba6c30d21a69a0e3a17c2affe2f3ebdef706097f594b1",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-03-02.json",
+      "bytes": 648,
+      "sha256": "3f8517e023989047e78acbe645db1de0f1fed0f7b6717518c74c981c043cf82f",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/2027-03-03.json",
+      "bytes": 1050,
+      "sha256": "665358da34e8a9b8f0f20eff6c7a712d881ba9e91eeceb0ad1fe98f36dbda4a5",
+      "puzzles": 1
+    },
+    {
+      "path": "nonogram/practice-Easy.json",
+      "bytes": 77178,
+      "sha256": "1738bead98f7309ac59b673dded40ef967476b8f2179340a75b595706d636fc0",
+      "puzzles": 200
+    },
+    {
+      "path": "nonogram/practice-Medium.json",
+      "bytes": 130233,
+      "sha256": "ccabb35a4c48b4b6745afcc04518e956a9435de7a60079b121f86f9050981312",
+      "puzzles": 200
+    },
+    {
+      "path": "nonogram/practice-Hard.json",
+      "bytes": 216977,
+      "sha256": "ebe010c007f0276ea74589e72e39cb96030fc24b996abca437976b54a724176e",
+      "puzzles": 200
+    }
+  ]
+}
