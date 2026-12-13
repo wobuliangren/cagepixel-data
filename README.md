@@ -1,18 +1,23 @@
-# CagePixel — Public Puzzle Data
+# CagePixel Puzzle Dataset
 
-Open data from [CagePixel](https://cagepixel.com): verified daily Killer Sudoku, Nonogram and Jigsaw Sudoku puzzles, published so that tools, researchers and AI assistants can use the same puzzles people play on the site.
+Daily and practice puzzles for CagePixel (https://cagepixel.com): Killer Sudoku, Nonogram and Jigsaw Sudoku. Every puzzle is engine-generated and independently verified to have a unique solution.
 
-Every puzzle in this repository has been checked by an independent solver before publication: it has exactly one solution, and that solution is reachable by human-style logical steps.
+- Version date: 2026-12-10 (matches the CagePixel build of the same date; daily puzzles run 2026-12-04 to 2027-03-03).
+- License: CC BY 4.0. Credit CagePixel and link https://cagepixel.com.
+- Source: https://github.com/wobuliangren/cagepixel-data (mirror in progress; Zenodo DOI and Hugging Face mirror pending account setup).
 
-## Contents
+## Contents (282 files, ~53 MB)
 
-- `manifest.json` — index of the published daily puzzle files (game, date, difficulty, file path on cagepixel.com).
-- Daily puzzle files themselves are served from the site under `https://cagepixel.com/data/{game}/{date}.json` and mirrored here in bulk releases.
+- `manifest.json` — dataset manifest: games, difficulties, date range, counts.
+- `shape-registry.jsonl` — Nonogram shape registry.
+- `killer/` — daily puzzles 2026-12-04 to 2027-03-03 (one JSON per day, 4 difficulties per file: Easy/Medium/Hard/Expert) plus practice banks `practice-Easy.json`, `practice-Medium.json`, `practice-Hard.json`, `practice-Expert.json` (200 puzzles each).
+- `nonogram/` — daily puzzles (5x5/10x10/15x15 rotating) plus practice banks `practice-Easy.json` (5x5), `practice-Medium.json` (10x10), `practice-Hard.json` (15x15), 200 puzzles each.
+- `jigsaw/` — daily puzzles (Easy/Medium/Hard) plus practice banks, 200 puzzles each.
 
-## Tools
+## File format
 
-The same data is callable through the free CagePixel MCP endpoint (`https://cagepixel-mcp.pages.dev/mcp`): `get_daily_puzzle`, `get_practice_puzzle`, `cage_combinations`, `explain_technique`. See https://cagepixel.com/api/ for details.
+Each daily JSON is a list of puzzle objects with at least: `id`, `seed`, `game`, `difficulty`, `solution`, `date`. Killer puzzles add `cageIds`, `cages`, `techniques`, `path`, `construction`. Jigsaw puzzles add `givens`, `regions`. Nonogram puzzles add `rows`, `cols`, `size`, `basis`, `source`. Practice banks use the same object shape without `date`.
 
-## License
+## Updates
 
-Data in this repository is published under CC BY 4.0. Attribution: "CagePixel (cagepixel.com)".
+Planned daily sync (GitHub + Zenodo + Hugging Face) once the Zenodo and Hugging Face accounts are set up. Until then this staging directory is the publish-ready snapshot.
