@@ -3,9 +3,9 @@
   "days": 90,
   "practicePerTier": 200,
   "elapsedMs": 474600.6791,
-  "files": 280,
-  "puzzles": 2720,
-  "totalBytes": 54096731,
+  "files": 293,
+  "puzzles": 5320,
+  "totalBytes": 57515582,
   "uniqueJigsawShapes": 870,
   "stats": {
     "killer:Easy": {
@@ -57,6 +57,9 @@
       "count": 200,
       "totalMs": 77601.52899999946,
       "maxMs": 2381.440399999963
+    },
+    "shikaku:practice": {
+      "count": 2600
     }
   },
   "manifest": [
@@ -1739,6 +1742,71 @@
       "bytes": 216977,
       "sha256": "ebe010c007f0276ea74589e72e39cb96030fc24b996abca437976b54a724176e",
       "puzzles": 200
+    },
+    {
+      "path": "shikaku/practice-10-Easy.json",
+      "bytes": 397430,
+      "sha256": "d84547fc27c82b984aecc54ca78dde7c6135a97017258ada7d2e0e89fc00f075"
+    },
+    {
+      "path": "shikaku/practice-10-Hard.json",
+      "bytes": 194363,
+      "sha256": "59524be04e727f8ba63d179a3899b664d22e8b1a28e46d1330f06ab244a47cb1"
+    },
+    {
+      "path": "shikaku/practice-10-Medium.json",
+      "bytes": 263543,
+      "sha256": "e47777a49c7da032069f1ea76e6a6e4f08dd1e3e6ae7f801431d5ff9654404b9"
+    },
+    {
+      "path": "shikaku/practice-15-Easy.json",
+      "bytes": 399448,
+      "sha256": "a18a9d7eb81dd80d084c515658d2a8fb062ae5cf18e40af250b040ced658902c"
+    },
+    {
+      "path": "shikaku/practice-15-Hard.json",
+      "bytes": 269102,
+      "sha256": "e3d9beccbab38f967e9ced136606df3429d05787d2ffa570f0c44259578c3584"
+    },
+    {
+      "path": "shikaku/practice-15-Medium.json",
+      "bytes": 326323,
+      "sha256": "aa97ebcf8972591705a951be09b80a655ff3f5e51b6fb15d82d642e1bf8f0436"
+    },
+    {
+      "path": "shikaku/practice-20-Expert.json",
+      "bytes": 500648,
+      "sha256": "aa0a48f499a659d5979b5927820a1fa275d8582ffcfc698efef5e6e7617c185f"
+    },
+    {
+      "path": "shikaku/practice-5-Easy.json",
+      "bytes": 251858,
+      "sha256": "808d81b3b99f0ca2d86d20f13880395cb711eed36b3f75bf43017fa5992c674c"
+    },
+    {
+      "path": "shikaku/practice-5-Hard.json",
+      "bytes": 110637,
+      "sha256": "c0497d88cb787b343ded636847afeef1d4274a4247cde2f25899ef468fa8b62b"
+    },
+    {
+      "path": "shikaku/practice-5-Medium.json",
+      "bytes": 139335,
+      "sha256": "516cbb8cbdac76779cd3a6e8dfbcb1f5c6fe9dc82bd52245eaf55f86c5bdb415"
+    },
+    {
+      "path": "shikaku/practice-7-Easy.json",
+      "bytes": 247216,
+      "sha256": "33e7174bf5690e3dff44936b5815f954d6ab33ccd17b40e136bfbe3bcac30a7e"
+    },
+    {
+      "path": "shikaku/practice-7-Hard.json",
+      "bytes": 138349,
+      "sha256": "0e136805eb70e87045f8536a93a01739dde775f392a4b266940dc06783b19f4b"
+    },
+    {
+      "path": "shikaku/practice-7-Medium.json",
+      "bytes": 180599,
+      "sha256": "1a065ee531b47c41d7b0edd538405cc34359b6120cd8294d87d354f6ee29309c"
     }
   ]
 }
